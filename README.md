@@ -13,7 +13,7 @@
 
 - 👨‍💻 All of my projects are available at [https://josereimondez.com/](https://josereimondez.com/)
 
-- 💬 Ask me about **Data Science, Python**
+- 💬 Ask me about **AI Engineering, Data Engineering, Python**
 
 - 📫 How to reach me **josereimondez29@gmail.com**
 
